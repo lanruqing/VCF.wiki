@@ -1,0 +1,1 @@
+https://api.valenciacf.com/v1/sports-teams/valencia-club-de-futbol-s-a-d-02/players?fields=number,position(id,name),player(id,jersey_name,jersey_number,slug,short_name,avatar(medium_type,image),avatar_hover(medium_type,image,thumb),list(medium_type,image),country(name,nationality))&locale=en
